@@ -1,0 +1,17 @@
+fastapi
+uvicorn
+sqlalchemy
+aiosqlite
+pydantic
+pydantic-settings
+python-dotenv
+groq
+tavily-python
+chromadb
+reportlab
+python-pptx
+httpx
+arxiv
+python-multipart
+psycopg2-binary
+asyncpg
